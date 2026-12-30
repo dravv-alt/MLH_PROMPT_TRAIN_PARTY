@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "label": "after_alt",
+    "success": 10,
+    "total": 10,
+    "mode_counts": {
+      "reflective_groq_best_effort": 9,
+      "reflective_groq": 1
+    },
+    "avg_final_score": 2.018,
+    "avg_nps": 0.431,
+    "avg_las": 0.62,
+    "avg_ccs": 0.967,
+    "best_effort_count": 9,
+    "ai_unavailable_count": 0
+  },
+  "rows": [
+    {
+      "turn": 1,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.94,
+      "score_nps": 0.67,
+      "score_las": 0.6,
+      "score_ccs": 0.67,
+      "score_passed": false,
+      "score_violations": [
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I keep pretending I'm fine, but by noon my body is buzzing.",
+      "response_text": "Your body is buzzing by noon, a physical sensation that contrasts with the feeling of being fine that you're trying to maintain. As the day unfolds, this disconnect between your physical state and your outward appearance may continue to affect how you feel and interact with the world around you."
+    },
+    {
+      "turn": 2,
+      "mode": "reflective_groq",
+      "score_final": 2.6,
+      "score_nps": 1.0,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": true,
+      "score_violations": [],
+      "identity_stripped_input": "My lead said 'quick ask' and I auto-said yes before I even thought.",
+      "response_text": "You immediately agreed to your lead's request without fully considering the implications, and now you're left to ponder the decision. Your automatic compliance has led to a sense of unresolved tension, marked by a lingering feeling of anxiety that has settled in after the fact."
+    },
+    {
+      "turn": 3,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "On the train home I replayed it five times and got mad at myself.",
+      "response_text": "As you sat on the train home, the memory of the event replayed in your mind, evoking feelings of frustration and self-criticism. The repetition of these thoughts has become a familiar pattern, leaving you with a sense of unresolved tension and lingering anxiety."
+    },
+    {
+      "turn": 4,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "Part of me says set limits, another part says don't be difficult.",
+      "response_text": "You're experiencing an internal conflict between setting limits and not wanting to be difficult, which is leaving you feeling uncertain about how to proceed. This uncertainty is causing you to reflect on your decision and its potential impact, leading to a sense of anxiety that is familiar to you from similar situations in the past."
+    },
+    {
+      "turn": 5,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 2.13,
+      "score_nps": 0.33,
+      "score_las": 0.8,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "When my brother called, I felt relief and irritation at the same time.",
+      "response_text": "As you navigated the mix of relief and irritation when your brother called, it's clear that your emotions were complex and multifaceted. Your immediate reaction and the feelings that followed have left you with a sense of unresolved tension, and it seems that this experience has become part of a recurring pattern in your interactions with him."
+    },
+    {
+      "turn": 6,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I wrote one boundary sentence in my notes app and deleted it twice.",
+      "response_text": "You've been grappling with setting a boundary, as evidenced by writing and deleting that sentence in your notes app, which suggests you're still figuring out how to assert yourself in this situation. As you continue to navigate this unresolved point, it's possible that the act of writing down your boundary, even if you deleted it, is a step towards clarifying what you want to communicate."
+    },
+    {
+      "turn": 7,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "In the team chat I finally said I can deliver [time_removed], not tonight.",
+      "response_text": "You've taken a step by expressing your boundaries in the team chat, stating you can deliver at a later time, and this decision has left the situation unresolved. As you move forward, the aftermath of this interaction may continue to unfold, potentially influenced by the recurring pattern of withdrawal and the emotional responses that follow."
+    },
+    {
+      "turn": 8,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "After sending it, my hands shook, but I didn't undo the message.",
+      "response_text": "Your hands shook after sending the message, a physical manifestation of the emotional turmoil that followed. The fact that you didn't undo the message suggests a sense of resolve, even as the aftermath continues to unfold and leave you with lingering feelings of anxiety."
+    },
+    {
+      "turn": 9,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I'm still tense, but the panic dropped from loud to manageable.",
+      "response_text": "The tension still lingers, a reminder that the panic may have subsided but the underlying emotions are still present. As you navigate this ongoing situation, the fact that the panic became more manageable suggests a sense of resilience that can be drawn upon to face whatever comes next."
+    },
+    {
+      "turn": 10,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I can see a pattern now: fear first, then clarity if I pause.",
+      "response_text": "You've noticed a pattern where fear arises first, followed by clarity when you take a moment to pause, and this sequence has been repeating over time. As you continue to recognize and reflect on this pattern, you may begin to uncover more insights into your thoughts and feelings, potentially leading to a deeper understanding of yourself and your experiences."
+    }
+  ],
+  "failures": []
+}

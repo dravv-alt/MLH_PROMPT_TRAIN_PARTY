@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "b83178e7db01035e",
+    "type": "split",
+    "children": [
+      {
+        "id": "1788beda87ca80b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1061e02f51868e69",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8dd3094a4e931e1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a5add3ba545706fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "81b490dad9840e17",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "75a3c492e334c3a0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e402d935e4493af6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4edd6bfbc1cccfaa",
+    "type": "split",
+    "children": [
+      {
+        "id": "660486897153e6df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cff606ab607b8bd8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Memory/Agent-Mem/Index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Index"
+            }
+          },
+          {
+            "id": "e60f2fd5a7679fc5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Memory/Agent-Mem/Index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Index"
+            }
+          },
+          {
+            "id": "503d1b4008f6e8d4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7f4f93feb3f424ce",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8b0195cf18e8dac9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Memory/Agent-Mem/Index.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Index"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "81b490dad9840e17",
+  "lastOpenFiles": [
+    "V2/v2_readme.md",
+    "Memory/Agent-Mem/Index.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_narrative-engine-full-timeline.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_narrative-section-handoff.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_00-42-session.md",
+    "Memory/Agent-Mem/Active Context.md",
+    "V2/backend/tmp/after_step3_alt.json",
+    "V2/backend/tmp/after_step3.json",
+    "V2/backend/tmp/before_step3.json",
+    "V2/backend/tmp",
+    "venv/Lib/site-packages/mdurl/__pycache__/__init__.cpython-313.pyc",
+    "venv/Lib/site-packages/mdurl/__pycache__/_url.cpython-313.pyc",
+    "venv/Lib/site-packages/mdurl/__pycache__/_parse.cpython-313.pyc",
+    "venv/Lib/site-packages/mdurl/__pycache__/_format.cpython-313.pyc",
+    "venv/Lib/site-packages/mdurl/__pycache__/_encode.cpython-313.pyc",
+    "venv/Lib/site-packages/mdurl/__pycache__/_decode.cpython-313.pyc",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_01-23-session.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_01-17-session.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_01-05-session.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_00-57-session.md",
+    "MLH_PROMPT_TRAIN_PARTY.md",
+    "Decision - Keep personalization situational (6-layer structure) instead of identity profiling..md",
+    "AGENT-MEM-RULES.md",
+    "Memory/Agent-Mem/mlh-prompt-train-party-2026-04-15_00-26-session.md",
+    "Memory/Agent-Mem/outbox/latest-handoff.md",
+    "Task - Save the first real checkpoint..md",
+    "get-shit-done/commands/gsd/map-codebase.md",
+    "Untitled.canvas"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "label": "before",
+    "success": 10,
+    "total": 10,
+    "mode_counts": {
+      "reflective_groq_best_effort": 6,
+      "reflective_groq": 4
+    },
+    "avg_final_score": 2.133,
+    "avg_nps": 0.466,
+    "avg_las": 0.7,
+    "avg_ccs": 0.967,
+    "best_effort_count": 6,
+    "ai_unavailable_count": 0
+  },
+  "rows": [
+    {
+      "turn": 1,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.8,
+      "score_nps": 0.33,
+      "score_las": 0.8,
+      "score_ccs": 0.67,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I woke up already exhausted and I can feel my chest tightening before anything even starts.",
+      "response_text": "You're starting your day already feeling exhausted, with a sense of tension in your chest that's present even before anything has begun. This feeling of exhaustion and tension seems to be a significant presence for you right now, and it's something that you're carrying with you as you move into your day."
+    },
+    {
+      "turn": 2,
+      "mode": "reflective_groq",
+      "score_final": 2.27,
+      "score_nps": 0.67,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": true,
+      "score_violations": [],
+      "identity_stripped_input": "At work I smiled and said yes to one more task even though I was already drowning.",
+      "response_text": "You found yourself in a situation at work where you agreed to take on an additional task despite already feeling overwhelmed. This decision has left you with a sense of unresolved tension, accompanied by feelings of anxiety that have arisen from trying to navigate the demands placed upon you."
+    },
+    {
+      "turn": 3,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 2.13,
+      "score_nps": 0.33,
+      "score_las": 0.8,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "Now my head keeps replaying that moment where I wanted to say no but froze.",
+      "response_text": "Your mind keeps revisiting that moment when you wanted to say no, but the words got stuck, and now it's hard to shake off the feeling that's lingering inside. The memory of freezing up instead of speaking your mind is still weighing on you, and it's clear that it's something that's been on your mind for a while now."
+    },
+    {
+      "turn": 4,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I feel angry that people keep expecting more, and then ashamed that I still comply.",
+      "response_text": "You're feeling angry because people keep expecting more from you, and that anger is followed by shame when you comply with those expectations. It's like you're caught between these two emotions, with the anger stemming from the pressure to constantly give more, and the shame that follows when you do give in to those expectations."
+    },
+    {
+      "turn": 5,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.93,
+      "score_nps": 0.33,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "My mom texted and I immediately felt guilty for not being available all the time.",
+      "response_text": "You felt a surge of guilt when your mom texted, highlighting the tension between your desire for availability and your need for personal space. This emotional response suggests that navigating relationships with authority figures can be complex and emotionally charged."
+    },
+    {
+      "turn": 6,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 2.13,
+      "score_nps": 0.33,
+      "score_las": 0.8,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "Part of me wants to set a boundary, but I am scared everyone will think I am selfish.",
+      "response_text": "You're torn between setting a boundary and worrying about how others might perceive you. This internal conflict is causing you some anxiety as you weigh your desire for boundaries against the potential impact on your relationships."
+    },
+    {
+      "turn": 7,
+      "mode": "reflective_groq",
+      "score_final": 2.27,
+      "score_nps": 0.67,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": true,
+      "score_violations": [],
+      "identity_stripped_input": "I wrote down what I actually need tonight and said it out loud twice.",
+      "response_text": "You've taken a significant step by acknowledging and verbalizing your needs, which can be a powerful way to clarify your thoughts and feelings. It's understandable that you're still navigating the aftermath of this experience, and it's okay to sit with the emotions that have arisen, including the sadness and shame that have come up for you."
+    },
+    {
+      "turn": 8,
+      "mode": "reflective_groq_best_effort",
+      "score_final": 1.8,
+      "score_nps": 0.0,
+      "score_las": 0.8,
+      "score_ccs": 1.0,
+      "score_passed": false,
+      "score_violations": [
+        "score_narrative_progression_below_0_6",
+        "score_final_below_2_2"
+      ],
+      "identity_stripped_input": "I did set one small boundary in a call, my voice shook, but I did not back out.",
+      "response_text": "You took a significant step by setting a boundary during the call, and even though your voice shook, you stood by your decision. This experience has left you with some lingering feelings, including a sense of uncertainty and a touch of anxiety that has settled in immediately after."
+    },
+    {
+      "turn": 9,
+      "mode": "reflective_groq",
+      "score_final": 2.47,
+      "score_nps": 0.67,
+      "score_las": 0.8,
+      "score_ccs": 1.0,
+      "score_passed": true,
+      "score_violations": [],
+      "identity_stripped_input": "I still feel anxious, but there is a tiny sense of relief that I did not abandon myself.",
+      "response_text": "You're still feeling anxious, but it's clear that taking care of yourself in this moment has brought a small sense of relief, a feeling that you didn't abandon your own needs. This sense of relief, though small, suggests that you're acknowledging your own resilience and capacity to make decisions that align with your well-being, even if the anxiety lingers."
+    },
+    {
+      "turn": 10,
+      "mode": "reflective_groq",
+      "score_final": 2.6,
+      "score_nps": 1.0,
+      "score_las": 0.6,
+      "score_ccs": 1.0,
+      "score_passed": true,
+      "score_violations": [],
+      "identity_stripped_input": "I want to pause here; it feels clearer than where I started.",
+      "response_text": "It sounds like you've reached a point where things feel a bit clearer for you now, which is a welcome change from where you started. Your decision to pause and step back seems to have given you a sense of clarity, even if some things are still unresolved."
+    }
+  ],
+  "failures": []
+}
